@@ -12,3 +12,4 @@ Runtimes only, no leaderboard times tracked:
 |1|~0.01s|
 |2|~0.01s|
 |3|~0.60s|
+|4|~0.01s|
