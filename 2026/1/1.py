@@ -5,7 +5,7 @@ start = time.time()
 
 from collections import Counter
 
-smallfilename = "1/input.txt"
+smallfilename = "input.txt"
 
 with open(smallfilename, 'r') as inp:
     data = Counter(map(int, inp.readlines())).most_common()
